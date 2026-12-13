@@ -910,339 +910,6 @@
             border-color: var(--red);
         }
 
-        /* Settings Section */
-        .btn-gallery-all {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 9px 15px;
-            border-radius: 11px;
-            background: rgba(56, 189, 248, 0.1);
-            border: 1px solid rgba(56, 189, 248, 0.3);
-            color: var(--cyan);
-            font-family: inherit;
-            font-size: 12.5px;
-            font-weight: 700;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .btn-gallery-all:hover {
-            background: var(--sky);
-            color: #ffffff;
-            border-color: var(--sky);
-            transform: translateY(-1px);
-            box-shadow: 0 8px 20px rgba(14, 165, 233, 0.32);
-        }
-
-        .settings-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .setting-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-subtle);
-            border-radius: var(--radius-lg);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.04);
-            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
-        }
-
-        .setting-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--border-accent);
-            box-shadow: 0 22px 44px -14px rgba(14, 165, 233, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.07);
-        }
-
-        .setting-img-container {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 16 / 10;
-            background-color: #02040a;
-            overflow: hidden;
-            cursor: pointer;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .setting-img-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
-        }
-
-        .setting-img-container:hover img {
-            transform: scale(1.06);
-            filter: brightness(1.04);
-        }
-
-        .zoom-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(5, 7, 14, 0.5);
-            backdrop-filter: blur(2px);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            opacity: 0;
-            transition: opacity 0.25s ease;
-        }
-
-        .setting-img-container:hover .zoom-overlay {
-            opacity: 1;
-        }
-
-        .zoom-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(14, 19, 31, 0.9);
-            border: 1px solid rgba(56, 189, 248, 0.45);
-            color: #ffffff;
-            padding: 8px 14px;
-            border-radius: 999px;
-            font-size: 12px;
-            font-weight: 700;
-            transform: translateY(6px);
-            transition: transform 0.25s ease;
-        }
-
-        .setting-img-container:hover .zoom-pill {
-            transform: translateY(0);
-        }
-
-        .zoom-pill i {
-            color: var(--cyan);
-        }
-
-        .setting-badge-tag {
-            position: absolute;
-            top: 11px;
-            left: 11px;
-            background: rgba(8, 12, 22, 0.82);
-            border: 1px solid rgba(56, 189, 248, 0.35);
-            color: var(--cyan);
-            font-size: 10.5px;
-            font-weight: 700;
-            letter-spacing: 0.6px;
-            padding: 4px 10px;
-            border-radius: 8px;
-            backdrop-filter: blur(8px);
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            z-index: 2;
-        }
-
-        /* Modern Segmented Tab Switcher for Aimbot */
-        .aimbot-subtabs-wrap {
-            padding: 12px 16px 0;
-        }
-
-        .aimbot-subtabs {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            background: rgba(5, 7, 14, 0.65);
-            border: 1px solid var(--border-subtle);
-            padding: 4px;
-            gap: 4px;
-            border-radius: 11px;
-        }
-
-        .subtab-btn {
-            padding: 7px 10px;
-            background: transparent;
-            border: none;
-            color: var(--text-secondary);
-            font-family: inherit;
-            font-size: 11.5px;
-            font-weight: 700;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .subtab-btn:hover:not(.active) {
-            color: var(--text-primary);
-            background: rgba(255, 255, 255, 0.04);
-        }
-
-        .subtab-btn.active {
-            background: linear-gradient(135deg, rgba(14, 165, 233, 0.25), rgba(56, 189, 248, 0.14));
-            color: var(--cyan);
-            box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.38);
-        }
-
-        .setting-content {
-            padding: 18px;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            flex: 1;
-        }
-
-        .setting-title-box {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-
-        .setting-card-title {
-            font-size: 15px;
-            font-weight: 800;
-            color: var(--text-primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            letter-spacing: 0.2px;
-        }
-
-        .setting-card-title i {
-            color: var(--cyan);
-            font-size: 14px;
-        }
-
-        .setting-pill {
-            font-size: 10.5px;
-            padding: 3px 10px;
-            border-radius: 999px;
-            font-weight: 700;
-            white-space: nowrap;
-        }
-
-        .pill-safe {
-            background: rgba(16, 185, 129, 0.14);
-            color: var(--emerald);
-            border: 1px solid rgba(52, 211, 153, 0.3);
-        }
-
-        .pill-custom {
-            background: rgba(168, 85, 247, 0.14);
-            color: #d8b4fe;
-            border: 1px solid rgba(192, 132, 252, 0.3);
-        }
-
-        /* Config Rows */
-        .setting-info-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            font-size: 12.5px;
-            animation: fadeSlide 0.24s ease;
-        }
-
-        @keyframes fadeSlide {
-            from {
-                opacity: 0;
-                transform: translateY(4px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .setting-info-list li {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            padding: 8px 10px;
-            border-radius: 9px;
-            background: rgba(5, 7, 14, 0.42);
-            border: 1px solid rgba(148, 163, 184, 0.08);
-        }
-
-        .info-label {
-            color: #cbd5e1;
-            font-weight: 500;
-            line-height: 1.35;
-        }
-
-        .val-badge {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            font-weight: 700;
-            padding: 3px 8px;
-            border-radius: 6px;
-            white-space: nowrap;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            flex-shrink: 0;
-        }
-
-        .val-on {
-            background: rgba(16, 185, 129, 0.15);
-            color: var(--emerald);
-            border: 1px solid rgba(52, 211, 153, 0.3);
-        }
-
-        .val-on::before {
-            content: '';
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--emerald);
-            box-shadow: 0 0 8px var(--emerald);
-        }
-
-        .val-off {
-            background: rgba(244, 63, 94, 0.12);
-            color: #fda4af;
-            border: 1px solid rgba(251, 113, 133, 0.26);
-        }
-
-        .val-off::before {
-            content: '';
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: #fb7185;
-            opacity: 0.75;
-        }
-
-        .val-num {
-            background: rgba(56, 189, 248, 0.12);
-            color: #bae6fd;
-            border: 1px solid rgba(56, 189, 248, 0.28);
-        }
-
-        .btn-preview-card {
-            width: 100%;
-            margin-top: auto;
-            padding: 11px 14px;
-            background: rgba(56, 189, 248, 0.08);
-            border: 1px solid rgba(56, 189, 248, 0.22);
-            color: var(--cyan);
-            border-radius: 11px;
-            font-family: inherit;
-            font-size: 12.5px;
-            font-weight: 700;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            transition: all 0.22s ease;
-        }
-
-        .btn-preview-card:hover {
-            background: linear-gradient(135deg, #0ea5e9, #2563eb);
-            color: #ffffff;
-            border-color: transparent;
-            box-shadow: 0 10px 24px -6px rgba(14, 165, 233, 0.45);
-        }
-
         /* Requirements Grid */
         .req-grid {
             display: grid;
@@ -1415,214 +1082,6 @@
             background: rgba(56, 189, 248, 0.12);
         }
 
-        /* Enhanced Lightbox Modal */
-        .lightbox-modal {
-            position: fixed;
-            inset: 0;
-            background: rgba(3, 5, 11, 0.92);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            z-index: 10000;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.26s ease, visibility 0.26s ease;
-        }
-
-        .lightbox-modal.active {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .lightbox-wrapper {
-            position: relative;
-            max-width: 980px;
-            width: 100%;
-            max-height: 94vh;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            transform: scale(0.96);
-            transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-
-        .lightbox-modal.active .lightbox-wrapper {
-            transform: scale(1);
-        }
-
-        .lightbox-topbar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-        }
-
-        .lightbox-title-group {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-            min-width: 0;
-        }
-
-        .lightbox-caption {
-            font-weight: 800;
-            color: #ffffff;
-            font-size: 15px;
-            line-height: 1.3;
-        }
-
-        .lightbox-desc {
-            font-size: 12.5px;
-            color: var(--text-secondary);
-        }
-
-        .lightbox-controls {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-shrink: 0;
-        }
-
-        .lightbox-counter {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            background: rgba(15, 23, 42, 0.88);
-            padding: 6px 12px;
-            border-radius: 10px;
-            border: 1px solid var(--border-subtle);
-            color: var(--cyan);
-            font-weight: 700;
-            white-space: nowrap;
-        }
-
-        .lightbox-close-btn {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            color: #ffffff;
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            font-size: 16px;
-            transition: all 0.2s ease;
-        }
-
-        .lightbox-close-btn:hover {
-            background: var(--red);
-            border-color: var(--red);
-        }
-
-        .lightbox-stage {
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .lightbox-img-box {
-            position: relative;
-            width: 100%;
-            max-height: 66vh;
-            border-radius: 16px;
-            overflow: hidden;
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.85);
-            background: #02040a;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .lightbox-img-box img {
-            max-width: 100%;
-            max-height: 66vh;
-            display: block;
-            object-fit: contain;
-        }
-
-        .lightbox-arrow {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(9, 13, 23, 0.84);
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            color: #ffffff;
-            width: 44px;
-            height: 44px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            font-size: 16px;
-            transition: all 0.2s ease;
-            z-index: 5;
-        }
-
-        .lightbox-arrow:hover {
-            background: var(--sky);
-            border-color: var(--sky);
-            transform: translateY(-50%) scale(1.06);
-        }
-
-        .lightbox-arrow.prev {
-            left: 14px;
-        }
-
-        .lightbox-arrow.next {
-            right: 14px;
-        }
-
-        /* Lightbox Thumbnail Strip */
-        .lightbox-thumbs {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-        }
-
-        .lightbox-thumb {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 6px;
-            border-radius: 11px;
-            background: rgba(15, 23, 42, 0.72);
-            border: 1px solid var(--border-subtle);
-            cursor: pointer;
-            color: var(--text-secondary);
-            font-family: inherit;
-            font-size: 11.5px;
-            font-weight: 700;
-            text-align: left;
-            transition: all 0.2s ease;
-        }
-
-        .lightbox-thumb img {
-            width: 48px;
-            height: 32px;
-            object-fit: cover;
-            border-radius: 6px;
-            flex-shrink: 0;
-        }
-
-        .lightbox-thumb:hover {
-            border-color: rgba(56, 189, 248, 0.4);
-            color: var(--text-primary);
-        }
-
-        .lightbox-thumb.active {
-            background: rgba(14, 165, 233, 0.16);
-            border-color: var(--cyan);
-            color: #ffffff;
-        }
-
         /* Scroll Reveal Utility (Progressive Enhancement) */
         html.js-reveal .reveal {
             opacity: 0;
@@ -1653,20 +1112,13 @@
         }
 
         /* Responsive Breakpoints */
-        @media (max-width: 1020px) {
-            .settings-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
         @media (max-width: 780px) {
             .nav-links {
                 display: none;
             }
 
             .action-grid,
-            .req-grid,
-            .settings-grid {
+            .req-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -1678,25 +1130,6 @@
             .video-showcase {
                 padding: 10px;
                 border-radius: 20px;
-            }
-
-            .lightbox-thumbs {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .lightbox-wrapper {
-                overflow-y: auto;
-            }
-
-            .lightbox-img-box,
-            .lightbox-img-box img {
-                max-height: 52vh;
-            }
-
-            .lightbox-arrow {
-                width: 38px;
-                height: 38px;
-                font-size: 14px;
             }
         }
 
@@ -1734,10 +1167,6 @@
             .action-card {
                 padding: 15px;
             }
-
-            .lightbox-thumb span {
-                font-size: 11px;
-            }
         }
     </style>
 </head>
@@ -1765,7 +1194,6 @@
             <div class="nav-links">
                 <a href="#video" class="nav-link active">Tutorial</a>
                 <a href="#unduhan" class="nav-link">Unduhan</a>
-                <a href="#setingan" class="nav-link">Setingan</a>
                 <a href="#persyaratan" class="nav-link">Persyaratan</a>
             </div>
 
@@ -1781,14 +1209,14 @@
         <section class="hero-header reveal is-visible">
             <div class="hero-pill">
                 <span class="status-dot"></span>
-                NO ROOT • VIP V4.7 • PLAY SAFE CONFIG
+                NO ROOT • PAKS VIP V4.7
             </div>
             <h1 class="hero-title">
                 TUTORIAL PEMASANGAN <span class="accent-gradient">PAKS VIP</span>
             </h1>
             <p class="hero-subtitle">
                 Ikuti panduan video resmi dari awal hingga selesai tanpa di-skip, unduh seluruh file pendukung, lalu
-                terapkan rekomendasi setingan <strong>Mas Bangkit</strong> agar stabil dan aman.
+                pastikan semua persyaratan sistem terpenuhi agar pemasangan berjalan lancar dan aman.
             </p>
             <div class="hero-meta-chips">
                 <span class="meta-chip chip-safe"><i class="fas fa-shield-halved"></i> Play Safe Mode</span>
@@ -1802,14 +1230,14 @@
         <section id="video" class="video-showcase reveal is-visible">
             <div class="video-container" id="videoContainer" role="button" tabindex="0"
                 aria-label="Putar Video Tutorial Pemasangan Paks">
-                <img id="ytThumbImg" src="https://i.ytimg.com/vi/9ZSS9KQTR7s/maxresdefault.jpg"
+                <img id="ytThumbImg" src="https://i.ytimg.com/vi/dXaR5mNA2ys/maxresdefault.jpg"
                     alt="Tutorial Pemasangan Paks">
 
                 <div class="video-top-badges">
                     <span class="video-warn-badge">
                         <i class="fas fa-circle-exclamation"></i> WAJIB TONTON • SKIP = BANNED
                     </span>
-                    <a href="https://youtu.be/9ZSS9KQTR7s" target="_blank" rel="noopener noreferrer"
+                    <a href="https://youtu.be/dXaR5mNA2ys?si=qoHvfKxnA7HthdQJ" target="_blank" rel="noopener noreferrer"
                         class="yt-float-badge" onclick="event.stopPropagation();" title="Buka langsung di YouTube">
                         <i class="fab fa-youtube"></i> Tonton di YouTube
                     </a>
@@ -1832,7 +1260,7 @@
                         Video Tutorial Resmi: <strong>PEMASANGAN PAKS (SKIP = BANNED)</strong>
                     </span>
                 </div>
-                <a href="https://youtu.be/9ZSS9KQTR7s" target="_blank" rel="noopener noreferrer" class="btn-yt-small"
+                <a href="https://youtu.be/dXaR5mNA2ys?si=qoHvfKxnA7HthdQJ" target="_blank" rel="noopener noreferrer" class="btn-yt-small"
                     id="btnYtSmall">
                     <i class="fas fa-arrow-up-right-from-square"></i> Buka di YouTube
                 </a>
@@ -1892,7 +1320,7 @@
                     <div class="action-arrow"><i class="fas fa-arrow-right"></i></div>
                 </a>
 
-                <a href="https://youtu.be/9ZSS9KQTR7s" target="_blank" rel="noopener noreferrer"
+                <a href="https://youtu.be/dXaR5mNA2ys?si=qoHvfKxnA7HthdQJ" target="_blank" rel="noopener noreferrer"
                     class="action-card action-red">
                     <div class="action-icon">
                         <i class="fab fa-youtube"></i>
@@ -1907,204 +1335,7 @@
             </div>
         </section>
 
-        <!-- Section 3: Setingan Mas Bangkit -->
-        <section id="setingan" class="glass-section reveal">
-            <div class="section-top">
-                <div class="section-heading-group">
-                    <span class="section-eyebrow"><i class="fas fa-sliders"></i> Rekomendasi Config</span>
-                    <h2 class="section-title">SETINGAN MAS BANGKIT</h2>
-                    <p class="section-desc">
-                        Gunakan panduan konfigurasi menu di bawah ini untuk pengaturan terbaik, stabil, dan aman (Play
-                        Safe). Klik gambar mana saja untuk memperbesar resolusi penuh.
-                    </p>
-                </div>
-                <button type="button" class="btn-gallery-all" onclick="openLightbox(0)">
-                    <i class="fas fa-images"></i> Galeri Full (4 Foto)
-                </button>
-            </div>
-
-            <div class="settings-grid">
-                <!-- Card 1: ESP Feature -->
-                <article class="setting-card">
-                    <div class="setting-img-container" onclick="openLightbox(0)" role="button" tabindex="0"
-                        aria-label="Perbesar foto Setingan ESP Feature"
-                        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(0);}">
-                        <span class="setting-badge-tag"><i class="fas fa-eye"></i> ESP</span>
-                        <img src="images/setingan-esp.jpg" alt="Setingan Mas Bangkit - ESP Feature" loading="lazy">
-                        <div class="zoom-overlay">
-                            <span class="zoom-pill"><i class="fas fa-magnifying-glass-plus"></i> Perbesar Foto</span>
-                        </div>
-                    </div>
-                    <div class="setting-content">
-                        <div class="setting-title-box">
-                            <h3 class="setting-card-title">
-                                <i class="fas fa-crosshairs"></i> ESP FEATURE
-                            </h3>
-                            <span class="setting-pill pill-safe">Play Safe</span>
-                        </div>
-                        <ul class="setting-info-list">
-                            <li>
-                                <span class="info-label">ESP 1 Auto (Simpel Mode)</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">ESP 2 Mark - (360 Radar)</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">ESP 3 Box Frame</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">ESP 4 Health (Bar HP)</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">ESP Outline VIP</span>
-                                <span class="val-badge val-off">OFF</span>
-                            </li>
-                        </ul>
-                        <button type="button" class="btn-preview-card" onclick="openLightbox(0)">
-                            <i class="fas fa-expand"></i> Lihat Detail Foto
-                        </button>
-                    </div>
-                </article>
-
-                <!-- Card 2: Wallhack -->
-                <article class="setting-card">
-                    <div class="setting-img-container" onclick="openLightbox(1)" role="button" tabindex="0"
-                        aria-label="Perbesar foto Setingan Wallhack"
-                        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox(1);}">
-                        <span class="setting-badge-tag"><i class="fas fa-shield-halved"></i> WALLHACK</span>
-                        <img src="images/setingan-wallhack.jpg" alt="Setingan Mas Bangkit - Wallhack" loading="lazy">
-                        <div class="zoom-overlay">
-                            <span class="zoom-pill"><i class="fas fa-magnifying-glass-plus"></i> Perbesar Foto</span>
-                        </div>
-                    </div>
-                    <div class="setting-content">
-                        <div class="setting-title-box">
-                            <h3 class="setting-card-title">
-                                <i class="fas fa-cube"></i> WALLHACK
-                            </h3>
-                            <span class="setting-pill pill-custom">Custom Color</span>
-                        </div>
-                        <ul class="setting-info-list">
-                            <li>
-                                <span class="info-label">Wallhack Chams (Red & Yellow)</span>
-                                <span class="val-badge val-off">OFF</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Wallhack Engine (Warna Custom)</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Warna Hidden (Di Balik Dinding)</span>
-                                <span class="val-badge val-num">5</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Warna Visible (Tembus Pandang)</span>
-                                <span class="val-badge val-num">2</span>
-                            </li>
-                        </ul>
-                        <button type="button" class="btn-preview-card" onclick="openLightbox(1)">
-                            <i class="fas fa-expand"></i> Lihat Detail Foto
-                        </button>
-                    </div>
-                </article>
-
-                <!-- Card 3: Aimbot Play Safe (2 Bagian) -->
-                <article class="setting-card">
-                    <div class="setting-img-container" id="aimbotImgContainer" onclick="openCurrentAimbotLightbox()"
-                        role="button" tabindex="0" aria-label="Perbesar foto Setingan Aimbot Play Safe"
-                        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCurrentAimbotLightbox();}">
-                        <span class="setting-badge-tag" id="aimbotTagBadge">
-                            <i class="fas fa-bullseye"></i> AIMBOT 1/2
-                        </span>
-                        <img src="images/setingan-aimbot-1.jpg" id="aimbotCardImg" alt="Setingan Mas Bangkit - Aimbot"
-                            loading="lazy">
-                        <div class="zoom-overlay">
-                            <span class="zoom-pill"><i class="fas fa-magnifying-glass-plus"></i> Perbesar Foto</span>
-                        </div>
-                    </div>
-
-                    <div class="aimbot-subtabs-wrap">
-                        <div class="aimbot-subtabs" role="tablist" aria-label="Pilih Bagian Aimbot">
-                            <button type="button" class="subtab-btn active" id="btnAimTab0" role="tab"
-                                aria-selected="true" onclick="switchAimbot(0)">
-                                Bagian 1 (Atas)
-                            </button>
-                            <button type="button" class="subtab-btn" id="btnAimTab1" role="tab" aria-selected="false"
-                                onclick="switchAimbot(1)">
-                                Bagian 2 (Bawah)
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="setting-content">
-                        <div class="setting-title-box">
-                            <h3 class="setting-card-title">
-                                <i class="fas fa-bullseye"></i> AIMBOT PLAY SAFE
-                            </h3>
-                            <span class="setting-pill pill-safe">Aman / Rekomendasi</span>
-                        </div>
-
-                        <!-- Panel info bagian 1 -->
-                        <ul class="setting-info-list" id="aimbotInfo1">
-                            <li>
-                                <span class="info-label">Royal & Custom Aimbot</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Scope Aimbot (All Weapons)</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Ignore Knocked & Bots</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Visibility Check</span>
-                                <span class="val-badge val-on">ON</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Priority / Bone Target</span>
-                                <span class="val-badge val-num">Distance / Chest</span>
-                            </li>
-                        </ul>
-
-                        <!-- Panel info bagian 2 -->
-                        <ul class="setting-info-list" id="aimbotInfo2" style="display: none;">
-                            <li>
-                                <span class="info-label">Condition</span>
-                                <span class="val-badge val-num">1 (Aim When Firing)</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Smoothing / Speed</span>
-                                <span class="val-badge val-num">60</span>
-                            </li>
-                            <li>
-                                <span class="info-label">FOV Range</span>
-                                <span class="val-badge val-num">38</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Distance Max</span>
-                                <span class="val-badge val-num">100m</span>
-                            </li>
-                            <li>
-                                <span class="info-label">Movement / Auto Recoil</span>
-                                <span class="val-badge val-num">0 / 0</span>
-                            </li>
-                        </ul>
-
-                        <button type="button" class="btn-preview-card" onclick="openCurrentAimbotLightbox()">
-                            <i class="fas fa-expand"></i> Lihat Detail Foto
-                        </button>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- Section 4: Persyaratan Wajib Sistem -->
+        <!-- Section 3: Persyaratan Wajib Sistem -->
         <section id="persyaratan" class="glass-section reveal">
             <div class="section-top">
                 <div class="section-heading-group">
@@ -2196,61 +1427,12 @@
         </footer>
     </main>
 
-    <!-- Modal Lightbox Preview Gambar -->
-    <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Pratinjau Setingan">
-        <div class="lightbox-wrapper">
-            <div class="lightbox-topbar">
-                <div class="lightbox-title-group">
-                    <div class="lightbox-caption" id="lightboxTitle">SETINGAN MAS BANGKIT</div>
-                    <div class="lightbox-desc" id="lightboxDesc"></div>
-                </div>
-                <div class="lightbox-controls">
-                    <div class="lightbox-counter" id="lightboxCounter">1 / 4</div>
-                    <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Tutup (Esc)">
-                        <i class="fas fa-times"></i>
-                    </button>
-                </div>
-            </div>
-
-            <div class="lightbox-stage" id="lightboxStage">
-                <button type="button" class="lightbox-arrow prev" id="lightboxPrev" aria-label="Foto Sebelumnya">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                <div class="lightbox-img-box">
-                    <img src="" id="lightboxImg" alt="Pratinjau Setingan Mas Bangkit">
-                </div>
-                <button type="button" class="lightbox-arrow next" id="lightboxNext" aria-label="Foto Selanjutnya">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
-
-            <div class="lightbox-thumbs" id="lightboxThumbs" aria-label="Pilih Foto Setingan">
-                <button type="button" class="lightbox-thumb" data-idx="0" onclick="openLightbox(0)">
-                    <img src="images/setingan-esp.jpg" alt="ESP">
-                    <span>1. ESP Feature</span>
-                </button>
-                <button type="button" class="lightbox-thumb" data-idx="1" onclick="openLightbox(1)">
-                    <img src="images/setingan-wallhack.jpg" alt="Wallhack">
-                    <span>2. Wallhack</span>
-                </button>
-                <button type="button" class="lightbox-thumb" data-idx="2" onclick="openLightbox(2)">
-                    <img src="images/setingan-aimbot-1.jpg" alt="Aimbot 1">
-                    <span>3. Aimbot (1/2)</span>
-                </button>
-                <button type="button" class="lightbox-thumb" data-idx="3" onclick="openLightbox(3)">
-                    <img src="images/setingan-aimbot-2.jpg" alt="Aimbot 2">
-                    <span>4. Aimbot (2/2)</span>
-                </button>
-            </div>
-        </div>
-    </div>
-
     <script>
         // Thumbnail YouTube resolusi tinggi dengan fallback otomatis ke hqdefault jika maxres tidak tersedia
         (function initThumbFallback() {
             const thumb = document.getElementById('ytThumbImg');
             if (!thumb) return;
-            const fallbackUrl = 'https://i.ytimg.com/vi/9ZSS9KQTR7s/hqdefault.jpg';
+            const fallbackUrl = 'https://i.ytimg.com/vi/dXaR5mNA2ys/hqdefault.jpg';
             function checkThumb() {
                 if (thumb.naturalWidth <= 120 && thumb.src !== fallbackUrl) {
                     thumb.src = fallbackUrl;
@@ -2272,7 +1454,7 @@
             videoContainer.removeAttribute('tabindex');
 
             videoContainer.innerHTML =
-                '<iframe src="https://www.youtube.com/embed/9ZSS9KQTR7s?autoplay=1&rel=0&enablejsapi=1" title="Tutorial Pemasangan Paks SKIP = BANNED" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+                '<iframe src="https://www.youtube.com/embed/dXaR5mNA2ys?autoplay=1&rel=0&enablejsapi=1" title="Tutorial Pemasangan Paks SKIP = BANNED" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
             videoContainer.style.cursor = 'default';
 
             if (window.location.protocol === 'file:') {
@@ -2296,149 +1478,6 @@
             });
         }
 
-        // Data Foto Setingan Mas Bangkit
-        const settingsGallery = [
-            {
-                src: 'images/setingan-esp.jpg',
-                title: 'SETINGAN MAS BANGKIT — ESP FEATURE',
-                desc: 'ESP 1 Auto (ON), ESP 2 Mark (ON), ESP 3 Box (ON), ESP 4 Health (ON), ESP Outline VIP (OFF)'
-            },
-            {
-                src: 'images/setingan-wallhack.jpg',
-                title: 'SETINGAN MAS BANGKIT — WALLHACK',
-                desc: 'Wallhack Chams (OFF), Wallhack Engine (ON), Hidden: 5, Visible: 2'
-            },
-            {
-                src: 'images/setingan-aimbot-1.jpg',
-                title: 'SETINGAN MAS BANGKIT — AIMBOT PLAY SAFE (BAGIAN 1)',
-                desc: 'Royal & Custom Aimbot (ON), Scope Aimbot (ON), Ignore Knocked/Bots (ON), Distance / Chest'
-            },
-            {
-                src: 'images/setingan-aimbot-2.jpg',
-                title: 'SETINGAN MAS BANGKIT — AIMBOT PLAY SAFE (BAGIAN 2)',
-                desc: 'Condition: 1 (Aim When Firing), Smoothing / Speed: 60, FOV Range: 38, Distance: 100m'
-            }
-        ];
-
-        let currentGalleryIndex = 0;
-        let currentAimbotTab = 0;
-
-        // Tab Switcher Card Aimbot
-        function switchAimbot(tabIndex) {
-            currentAimbotTab = tabIndex;
-            const btn0 = document.getElementById('btnAimTab0');
-            const btn1 = document.getElementById('btnAimTab1');
-            const cardImg = document.getElementById('aimbotCardImg');
-            const info1 = document.getElementById('aimbotInfo1');
-            const info2 = document.getElementById('aimbotInfo2');
-            const badge = document.getElementById('aimbotTagBadge');
-
-            if (tabIndex === 0) {
-                btn0.classList.add('active');
-                btn0.setAttribute('aria-selected', 'true');
-                btn1.classList.remove('active');
-                btn1.setAttribute('aria-selected', 'false');
-                cardImg.src = 'images/setingan-aimbot-1.jpg';
-                info1.style.display = 'flex';
-                info2.style.display = 'none';
-                badge.innerHTML = '<i class="fas fa-bullseye"></i> AIMBOT 1/2';
-            } else {
-                btn1.classList.add('active');
-                btn1.setAttribute('aria-selected', 'true');
-                btn0.classList.remove('active');
-                btn0.setAttribute('aria-selected', 'false');
-                cardImg.src = 'images/setingan-aimbot-2.jpg';
-                info1.style.display = 'none';
-                info2.style.display = 'flex';
-                badge.innerHTML = '<i class="fas fa-bullseye"></i> AIMBOT 2/2';
-            }
-        }
-
-        function openCurrentAimbotLightbox() {
-            openLightbox(currentAimbotTab === 0 ? 2 : 3);
-        }
-
-        // Lightbox Modal
-        const lightboxModal = document.getElementById('lightboxModal');
-        const lightboxImg = document.getElementById('lightboxImg');
-        const lightboxTitle = document.getElementById('lightboxTitle');
-        const lightboxDesc = document.getElementById('lightboxDesc');
-        const lightboxCounter = document.getElementById('lightboxCounter');
-        const lightboxClose = document.getElementById('lightboxClose');
-        const lightboxPrev = document.getElementById('lightboxPrev');
-        const lightboxNext = document.getElementById('lightboxNext');
-        const lightboxThumbs = document.querySelectorAll('.lightbox-thumb');
-        const lightboxStage = document.getElementById('lightboxStage');
-
-        function updateLightboxView() {
-            const item = settingsGallery[currentGalleryIndex];
-            if (!item) return;
-            lightboxImg.src = item.src;
-            lightboxTitle.textContent = item.title;
-            lightboxDesc.textContent = item.desc;
-            lightboxCounter.textContent = (currentGalleryIndex + 1) + ' / ' + settingsGallery.length;
-
-            lightboxThumbs.forEach(function (thumbBtn) {
-                const idx = Number(thumbBtn.getAttribute('data-idx'));
-                thumbBtn.classList.toggle('active', idx === currentGalleryIndex);
-            });
-        }
-
-        function openLightbox(index) {
-            currentGalleryIndex = (index + settingsGallery.length) % settingsGallery.length;
-            updateLightboxView();
-            lightboxModal.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeLightbox() {
-            lightboxModal.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-
-        function showNextImage() {
-            currentGalleryIndex = (currentGalleryIndex + 1) % settingsGallery.length;
-            updateLightboxView();
-        }
-
-        function showPrevImage() {
-            currentGalleryIndex = (currentGalleryIndex - 1 + settingsGallery.length) % settingsGallery.length;
-            updateLightboxView();
-        }
-
-        if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
-        if (lightboxNext) lightboxNext.addEventListener('click', showNextImage);
-        if (lightboxPrev) lightboxPrev.addEventListener('click', showPrevImage);
-
-        if (lightboxModal) {
-            lightboxModal.addEventListener('click', function (e) {
-                if (e.target === lightboxModal) closeLightbox();
-            });
-        }
-
-        // Touch swipe support pada Lightbox
-        if (lightboxStage) {
-            let touchStartX = 0;
-            lightboxStage.addEventListener('touchstart', function (e) {
-                touchStartX = e.changedTouches[0].screenX;
-            }, { passive: true });
-            lightboxStage.addEventListener('touchend', function (e) {
-                const diff = e.changedTouches[0].screenX - touchStartX;
-                if (Math.abs(diff) > 45) {
-                    if (diff < 0) showNextImage();
-                    else showPrevImage();
-                }
-            }, { passive: true });
-        }
-
-        // Navigasi Keyboard Lightbox
-        window.addEventListener('keydown', function (e) {
-            if (!lightboxModal.classList.contains('active')) return;
-            if (e.key === 'Escape') closeLightbox();
-            if (e.key === 'ArrowRight') showNextImage();
-            if (e.key === 'ArrowLeft') showPrevImage();
-        });
-
         // Scroll Reveal & Active Nav Link Highlighting
         (function initScrollEffects() {
             const reveals = document.querySelectorAll('.reveal');
@@ -2460,7 +1499,7 @@
             }
 
             const navLinks = document.querySelectorAll('.nav-link');
-            const sections = ['video', 'unduhan', 'setingan', 'persyaratan']
+            const sections = ['video', 'unduhan', 'persyaratan']
                 .map(function (id) { return document.getElementById(id); })
                 .filter(Boolean);
 
